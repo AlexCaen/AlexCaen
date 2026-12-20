@@ -6,7 +6,7 @@ I'm a passionate **Full-Stack Developer** with experience building robust digita
 
 I build and maintain projects end to end-from discussing the initial idea through to launch and ongoing support.
 
-- **Languages**: I've worked with: Python, Rust, JavaScript, Go.
+- **Languages**: I've worked with: Python, Rust, JavaScript, TypeScript, Go.
 
 - **Automation**: Designing scripts and systems to eliminate repetitive tasks and streamline workflows.
 
